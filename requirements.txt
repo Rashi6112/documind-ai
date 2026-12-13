@@ -1,0 +1,7 @@
+
+streamlit
+pymupdf
+sentence-transformers
+scikit-learn
+numpy
+google-genai>=2.34,<3
